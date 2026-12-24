@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cpptank3/cpptank3.vcxproj" Id="f8549364-893e-47c2-8bc4-a64d355368f6" />
+</Solution>
